@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(curl.exe -s -X POST http://127.0.0.1:8000/auth/login -H \"Content-Type: application/json\" -d $body -w \"\\\\nStatus: %{http_code}\")",
-      "PowerShell($body = '{\"email\":\"admin@amenbank.com.tn\",\"password\":\"Admin@2024\"}')"
-    ]
-  }
-}
