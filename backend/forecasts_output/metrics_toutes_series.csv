@@ -1,0 +1,6 @@
+﻿Modele,Serie,MAE,RMSE,R2
+XGBoost,nb_nouveaux_comptes,6.78,7.62,0.9371
+XGBoost,Bancassurance,1.44,1.7,0.9508
+XGBoost,Carte,7.34,7.64,0.9263
+XGBoost,Digital,8.26,9.0,0.9281
+XGBoost,Pack,2.71,3.1,0.9682

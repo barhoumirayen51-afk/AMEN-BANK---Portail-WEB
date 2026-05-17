@@ -1,0 +1,17 @@
+segment,nb_clients,pct_clients,priorite,risque,description,action
+Client VIP,3011,30.1,HAUTE,Faible,Clients à fort potentiel avec revenus élevés et engagement multi-produits,Proposer Pack Amen Gold ou Amen Silver
+Client VIP,3011,30.1,HAUTE,Faible,Clients à fort potentiel avec revenus élevés et engagement multi-produits,Attribuer un conseiller dédié
+Client VIP,3011,30.1,HAUTE,Faible,Clients à fort potentiel avec revenus élevés et engagement multi-produits,Offrir conditions préférentielles crédits
+Client VIP,3011,30.1,HAUTE,Faible,Clients à fort potentiel avec revenus élevés et engagement multi-produits,Inviter aux événements exclusifs
+Client Actif,2061,20.6,MOYENNE,Moyen,Clients réguliers avec bonne activité transactionnelle et fort potentiel de montée en gamme,Proposer des produits d'épargne complémentaires
+Client Actif,2061,20.6,MOYENNE,Moyen,Clients réguliers avec bonne activité transactionnelle et fort potentiel de montée en gamme,Encourager l'utilisation des services digitaux
+Client Actif,2061,20.6,MOYENNE,Moyen,Clients réguliers avec bonne activité transactionnelle et fort potentiel de montée en gamme,Proposer une assurance vie ou habitation
+Client Actif,2061,20.6,MOYENNE,Moyen,Clients réguliers avec bonne activité transactionnelle et fort potentiel de montée en gamme,Offrir des avantages de fidélité bancaire
+Client Épargne,2670,26.7,SURVEILLANCE,Faible,Clients orientés épargne avec faible engagement transactionnel mais soldes élevés,Stimuler l'activité transactionnelle par des offres ciblées
+Client Épargne,2670,26.7,SURVEILLANCE,Faible,Clients orientés épargne avec faible engagement transactionnel mais soldes élevés,Proposer des placements à terme avantageux
+Client Épargne,2670,26.7,SURVEILLANCE,Faible,Clients orientés épargne avec faible engagement transactionnel mais soldes élevés,Offrir des outils de gestion patrimoniale
+Client Épargne,2670,26.7,SURVEILLANCE,Faible,Clients orientés épargne avec faible engagement transactionnel mais soldes élevés,Inciter à diversifier les produits financiers souscrits
+Client Inactif,2258,22.6,HAUTE,Élevé,Clients peu actifs nécessitant une stratégie de réactivation urgente,Lancer une campagne de réactivation ciblée
+Client Inactif,2258,22.6,HAUTE,Élevé,Clients peu actifs nécessitant une stratégie de réactivation urgente,Proposer une offre de bienvenue revampée
+Client Inactif,2258,22.6,HAUTE,Élevé,Clients peu actifs nécessitant une stratégie de réactivation urgente,Analyser les motifs de désengagement
+Client Inactif,2258,22.6,HAUTE,Élevé,Clients peu actifs nécessitant une stratégie de réactivation urgente,Proposer une consultation personnalisée gratuite

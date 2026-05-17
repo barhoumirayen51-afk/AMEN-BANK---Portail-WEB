@@ -1,0 +1,25 @@
+﻿periode,prevision,mois_nom,annee,mois,target
+2025-02-01,195,Feb 2025,2025,2,nb_nouveaux_comptes
+2025-03-01,195,Mar 2025,2025,3,nb_nouveaux_comptes
+2025-04-01,164,Apr 2025,2025,4,nb_nouveaux_comptes
+2025-05-01,170,May 2025,2025,5,nb_nouveaux_comptes
+2025-06-01,167,Jun 2025,2025,6,nb_nouveaux_comptes
+2025-07-01,144,Jul 2025,2025,7,nb_nouveaux_comptes
+2025-08-01,137,Aug 2025,2025,8,nb_nouveaux_comptes
+2025-09-01,190,Sep 2025,2025,9,nb_nouveaux_comptes
+2025-10-01,195,Oct 2025,2025,10,nb_nouveaux_comptes
+2025-11-01,201,Nov 2025,2025,11,nb_nouveaux_comptes
+2025-12-01,201,Dec 2025,2025,12,nb_nouveaux_comptes
+2026-01-01,199,Jan 2026,2026,1,nb_nouveaux_comptes
+2026-02-01,199,Feb 2026,2026,2,nb_nouveaux_comptes
+2026-03-01,199,Mar 2026,2026,3,nb_nouveaux_comptes
+2026-04-01,179,Apr 2026,2026,4,nb_nouveaux_comptes
+2026-05-01,186,May 2026,2026,5,nb_nouveaux_comptes
+2026-06-01,179,Jun 2026,2026,6,nb_nouveaux_comptes
+2026-07-01,163,Jul 2026,2026,7,nb_nouveaux_comptes
+2026-08-01,152,Aug 2026,2026,8,nb_nouveaux_comptes
+2026-09-01,194,Sep 2026,2026,9,nb_nouveaux_comptes
+2026-10-01,201,Oct 2026,2026,10,nb_nouveaux_comptes
+2026-11-01,201,Nov 2026,2026,11,nb_nouveaux_comptes
+2026-12-01,201,Dec 2026,2026,12,nb_nouveaux_comptes
+2027-01-01,199,Jan 2027,2027,1,nb_nouveaux_comptes

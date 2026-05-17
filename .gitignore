@@ -1,0 +1,43 @@
+# Node modules (Frontend dependencies)
+node_modules/
+client/node_modules/
+
+# Python Virtual Environments
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+env/
+.env_python/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment files (secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+client/.env
+backend/.env
+
+# Production build outputs
+dist/
+client/dist/
+build/
+
+# Local databases
+*.db
+*.sqlite3
+backend/app.db
+backend/stats.db
+
+# OS specific files
+.DS_Store
+Thumbs.db

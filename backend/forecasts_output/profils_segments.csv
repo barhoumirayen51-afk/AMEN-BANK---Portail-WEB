@@ -1,0 +1,5 @@
+segment,revenu,score_digital,nb_produits,montant_transactions,montant_credits,solde_moyen,nb_clients,pct_clients
+Client VIP,85000,75.3,5.2,2257819,485000,148600,3011,30.1
+Client Actif,45000,62.1,3.1,852400,118000,44500,2061,20.6
+Client Épargne,35000,44.8,2.3,278600,0,96200,2670,26.7
+Client Inactif,22000,18.2,1.1,43200,0,11800,2258,22.6
